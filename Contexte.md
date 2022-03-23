@@ -1,0 +1,7 @@
+Actuellement, les seules informations concernant ces écoles se trouvent sur le site de la commune, avec seulement quelques données de contacts et de localisation, les projets d'établissement et pédagogiques ainsi qu'une vidéo. Aucune précision concernant les actualités et événements internes aux écoles ne sont présentes.
+
+Pour les enfants et leurs parents, les informations concernant l'organisation (calendriers/horaires, réunions de parents, etc.) dans ces écoles ainsi que les différents documents pédagogiques (devoirs, sorties scolaires, réservations repas, etc.) se font essentiellement sous format papier et par le biais du journal de classe.
+
+Dans le contexte actuel, seule la page Facebook des établissements est utilisée comme contact direct à distance entre les parents et les enseignants. L'idée première est d'utiliser ce réseau social afin de communiquer sur les événements principaux. Cependant ce canal ne permet pas une bonne gestion de l'organisation entre les différents enseignants avec les élèves et leurs parents.
+
+L'évolution importante de la population scolaire (plus d'enfants donc plus de profs) et la demande grandissante des parents afin de recevoir les informations à distance ne vont pas dans le sens des méthodes actuelles.
