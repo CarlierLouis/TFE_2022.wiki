@@ -1,16 +1,16 @@
 # Wiki 
-[Home](https://github.com/CarlierLouis/TFE_2022/wiki)
+* [Home](https://github.com/CarlierLouis/TFE_2022/wiki)
 
-[Client et cibles](https://github.com/CarlierLouis/TFE_2022/wiki/Client-et-cibles)
+* [Client et cibles](https://github.com/CarlierLouis/TFE_2022/wiki/Client-et-cibles)
 
-[Contexte](https://github.com/CarlierLouis/TFE_2022/wiki/Contexte)
+* [Contexte](https://github.com/CarlierLouis/TFE_2022/wiki/Contexte)
 
-[Besoin et attentes](https://github.com/CarlierLouis/TFE_2022/wiki/Besoin-et-attentes)
+* [Besoin et attentes](https://github.com/CarlierLouis/TFE_2022/wiki/Besoin-et-attentes)
 
-[Backlog](https://github.com/CarlierLouis/TFE_2022/wiki/Backlog)
+* [Backlog](https://github.com/CarlierLouis/TFE_2022/wiki/Backlog)
 
-[Technologies utilisées](https://github.com/CarlierLouis/TFE_2022/wiki/Technologies-utilis%C3%A9es)
+* [Technologies utilisées](https://github.com/CarlierLouis/TFE_2022/wiki/Technologies-utilis%C3%A9es)
 
-[Motivation](https://github.com/CarlierLouis/TFE_2022/wiki/Motivation)
+* [Motivation](https://github.com/CarlierLouis/TFE_2022/wiki/Motivation)
 
-[Méthodologie de travail](https://github.com/CarlierLouis/TFE_2022/wiki/M%C3%A9thodologie-de-travail)
+* [Méthodologie de travail](https://github.com/CarlierLouis/TFE_2022/wiki/M%C3%A9thodologie-de-travail)
