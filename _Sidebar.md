@@ -7,7 +7,7 @@
 
 * [Besoin et attentes](https://github.com/CarlierLouis/TFE_2022/wiki/Besoin-et-attentes)
 
-* [Backlog](https://github.com/CarlierLouis/TFE_2022/wiki/Backlog)
+* [Backlog/Trello](https://github.com/CarlierLouis/TFE_2022/wiki/Backlog-Trello)
 
 * [Technologies utilisées](https://github.com/CarlierLouis/TFE_2022/wiki/Technologies-utilis%C3%A9es)
 
