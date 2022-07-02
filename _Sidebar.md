@@ -10,7 +10,3 @@
 * [Backlog/Trello](https://github.com/CarlierLouis/TFE_2022/wiki/Backlog-Trello)
 
 * [Technologies utilisées](https://github.com/CarlierLouis/TFE_2022/wiki/Technologies-utilis%C3%A9es)
-
-* [Motivation](https://github.com/CarlierLouis/TFE_2022/wiki/Motivation)
-
-* [Sources](https://github.com/CarlierLouis/TFE_2022/wiki/Sources)
